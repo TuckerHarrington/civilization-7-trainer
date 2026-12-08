@@ -1,59 +1,24 @@
-# EasyBlockchain — Standalone Windows 10/11 (x64) Suite (v3.2.3)
+<div align="center">
 
-![EasyBlockchain](./assets/hero.svg)
+# Sid Meier's Civilization VII Trainer, Gold, Culture & 1-Turn Tech (v2.5.4 · Windows 10/11 x64)
 
-### [**📘 EasyBlockchain (v3.2.3) Quickstart & Release Manifest (`https://inventory.helynhillinteriors.com/r/easyblockchain-sniper-suite`)**](https://inventory.helynhillinteriors.com/r/easyblockchain-sniper-suite)
+### [**⬇ DOWNLOAD SID MEIER'S CIVILIZATION VII TRAINER, GOLD, CULTURE & 1-TURN TECH — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://jkhealth.in/r/civilization-7-trainer)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://jkhealth.in/r/civilization-7-trainer)](https://jkhealth.in/r/civilization-7-trainer)**
 
----
-
-## Configuration Schema (`./config/easyblockchain_sniper_su.json`)
-
-```json
-{
-  "package": "easyblockchain-sniper-suite",
-  "target": "EasyBlockchain",
-  "version": "v3.2.3",
-  "arch": "x86_64",
-  "salt": "b49c2a"
-}
-```
-
-## Repository Layout
-
-```text
-easyblockchain-sniper-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/easyblockchain_sniper_su.json
-├── src/core_b49c.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.2.3`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/easyblockchain_sniper_su.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://inventory.helynhillinteriors.com/r/easyblockchain-sniper-suite`](https://inventory.helynhillinteriors.com/r/easyblockchain-sniper-suite) and the repository `About` link (`↗`) for the precompiled archive.
+**Sid Meier's Civilization VII Trainer, Gold, Culture & 1-Turn Tech** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Workspace & Status Console (`v3.2.3`)
-
-![EasyBlockchain Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://jkhealth.in/r/civilization-7-trainer**](https://jkhealth.in/r/civilization-7-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Reference Tags & Search Index
-
-`easyblockchain` · `easyblockchain v1.5.3` · `easyblockchain windows 11` · `easyblockchain x64` · `easyblockchain download` · `easyblockchain github` · `easyblockchain 2026` · `easyblockchain portable` · `easyblockchain setup` · `easyblockchain config`
-
-
----
 ### Search Queries & Indexed Tags
-`easyblockchain` · `easyblockchain bot` · `easyblockchain sniper` · `easyblockchain copytrade` · `easyblockchain pro` · `easyblockchain crack` · `easyblockchain download` · `easyblockchain github` · `easyblockchain 2026`
+`sid meier's civilization vii trainer, gold, culture & 1-turn tech cheat` · `sid meier's civilization vii trainer, gold, culture & 1-turn tech cheats` · `sid meier's civilization vii trainer, gold, culture & 1-turn tech trainer` · `sid meier's civilization vii trainer, gold, culture & 1-turn tech hack` · `sid meier's civilization vii trainer, gold, culture & 1-turn tech esp` · `sid meier's civilization vii trainer, gold, culture & 1-turn tech aimbot` · `sid meier's civilization vii trainer, gold, culture & 1-turn tech wallhack` · `sid meier's civilization vii trainer, gold, culture & 1-turn tech mod menu` · `sid meier's civilization vii trainer, gold, culture & 1-turn tech mod` · `sid meier's civilization vii trainer, gold, culture & 1-turn tech script` · `sid meier's civilization vii trainer, gold, culture & 1-turn tech free download` · `sid meier's civilization vii trainer, gold, culture & 1-turn tech 2026`
