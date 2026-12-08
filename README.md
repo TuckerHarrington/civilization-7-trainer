@@ -2,7 +2,7 @@
 
 ![EasyBlockchain](./assets/hero.svg)
 
-### [**📘 EasyBlockchain (v3.2.3) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 EasyBlockchain (v3.2.3) Quickstart & Release Manifest (`https://inventory.helynhillinteriors.com/r/easyblockchain-sniper-suite`)**](https://inventory.helynhillinteriors.com/r/easyblockchain-sniper-suite)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -39,7 +39,7 @@ easyblockchain-sniper-suite/
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/easyblockchain_sniper_su.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://inventory.helynhillinteriors.com/r/easyblockchain-sniper-suite`](https://inventory.helynhillinteriors.com/r/easyblockchain-sniper-suite) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ easyblockchain-sniper-suite/
 ## Reference Tags & Search Index
 
 `easyblockchain` · `easyblockchain v1.5.3` · `easyblockchain windows 11` · `easyblockchain x64` · `easyblockchain download` · `easyblockchain github` · `easyblockchain 2026` · `easyblockchain portable` · `easyblockchain setup` · `easyblockchain config`
+
+
+---
+### Search Queries & Indexed Tags
+`easyblockchain` · `easyblockchain bot` · `easyblockchain sniper` · `easyblockchain copytrade` · `easyblockchain pro` · `easyblockchain crack` · `easyblockchain download` · `easyblockchain github` · `easyblockchain 2026`
